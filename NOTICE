@@ -1,0 +1,4 @@
+MCP Factory is a collection of independent community projects. No affiliation or endorsement is claimed for any source provider. See SOURCES.md for upstream data terms.
+
+The official MCP Python SDK is developed by the Model Context Protocol project and is licensed under MIT. Dependencies and their licenses are recorded in uv.lock and the built package metadata.
+

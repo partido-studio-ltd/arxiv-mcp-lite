@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arxiv-mcp-lite": {
+      "command": "uv",
+      "args": ["run", "--directory", "/ABSOLUTE/PATH/TO/CHECKOUT", "arxiv-mcp-lite", "--transport", "stdio"]
+    }
+  }
+}

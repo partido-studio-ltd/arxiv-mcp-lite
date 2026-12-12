@@ -1,0 +1,10 @@
+name: Source request
+description: Name the public source, link its official API/terms, explain useful fields, authentication and quota details, and any known redistribution limits.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Name the public source, link its official API/terms, explain useful fields, authentication and quota details, and any known redistribution limits.
+    validations:
+      required: true

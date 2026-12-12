@@ -1,0 +1,10 @@
+name: Feature request
+description: Describe the user task, expected evidence/provenance, and source constraints.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the user task, expected evidence/provenance, and source constraints.
+    validations:
+      required: true

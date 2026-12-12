@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.<verified-namespace>/arxiv-mcp-lite",
+  "title": "arxiv-mcp-lite",
+  "description": "Search arXiv with compact provenance, exact versions, citations, and bounded local PDF excerpts.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/partido-studio-ltd/arxiv-mcp-lite",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "<publish-arxiv-mcp-lite-to-pypi-first>",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

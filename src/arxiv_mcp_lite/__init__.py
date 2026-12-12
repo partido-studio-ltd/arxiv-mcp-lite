@@ -1,0 +1,1 @@
+"""arXiv MCP Lite."""

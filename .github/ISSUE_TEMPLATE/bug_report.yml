@@ -1,0 +1,10 @@
+name: Bug report
+description: Describe the unexpected behavior, steps to reproduce, expected result, provider/source, and sanitized error. Do not attach secrets or private data.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the unexpected behavior, steps to reproduce, expected result, provider/source, and sanitized error. Do not attach secrets or private data.
+    validations:
+      required: true
